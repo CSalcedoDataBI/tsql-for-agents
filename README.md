@@ -48,6 +48,8 @@ T-SQL does not describe itself. Built-in scalar functions such as `LEN` or `DATE
   [Agent-Skills](https://github.com/MicrosoftDocs/Agent-Skills) summarises Azure SQL from Microsoft
   Learn; this repo links to it instead of duplicating it.
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/tsql-for-agents/issues/new/choose). Spanish is welcome too.
+
 ## License
 
 [MIT](LICENSE).
